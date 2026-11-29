@@ -2,7 +2,6 @@
  * Tests for CommonSiteFileSelectorModal – exercises data loading, search, selection,
  * pagination load-more trigger, and error handling with the VirtualList mock.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {act, fireEvent, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

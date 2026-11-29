@@ -2,7 +2,6 @@
  * Tests for RichEmbedGalleryEditor – verifies that gallery data is fetched on open,
  * the modal title is displayed, and that onConfirm / onCancel callbacks fire correctly.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {act, fireEvent, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

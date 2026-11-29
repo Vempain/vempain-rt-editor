@@ -2,7 +2,6 @@
  * Tests for RichEmbedLastEditor – covers type selection, count validation,
  * initial value pre-population, confirmation and cancellation.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {fireEvent, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

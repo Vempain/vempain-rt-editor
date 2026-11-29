@@ -3,7 +3,6 @@
  * the toolbar, editing existing placeholders by clicking them, the selection
  * save/restore around the dialogs and the embed reporting to the host.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {fireEvent, screen, waitFor, within} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

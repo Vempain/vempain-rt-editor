@@ -4,7 +4,7 @@
  * Selections are placed with Range/Selection APIs and the toolbar is driven
  * with mouseDown events, exactly like a browser would do it.
  */
-import React, {useState} from 'react';
+import {useState} from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {fireEvent, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

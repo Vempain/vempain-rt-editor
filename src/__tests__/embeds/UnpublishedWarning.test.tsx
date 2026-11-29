@@ -1,7 +1,6 @@
 /**
  * Tests for the warning triangle that marks a resource never published to the website.
  */
-import React from 'react';
 import {describe, expect, it} from '@jest/globals';
 import {render, screen} from '@testing-library/react';
 import {isUnpublished, UNPUBLISHED_WARNING_TEXT, UnpublishedWarning} from '../../embeds/UnpublishedWarning';

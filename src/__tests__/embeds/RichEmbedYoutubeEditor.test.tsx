@@ -2,7 +2,6 @@
  * Tests for RichEmbedYoutubeEditor – covers URL validation, initial value,
  * confirmation, and cancellation.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
@@ -118,4 +117,3 @@ describe('RichEmbedYoutubeEditor', () => {
         expect(screen.getByDisplayValue('https://www.youtube.com/watch?v=new')).toBeInTheDocument();
     });
 });
-

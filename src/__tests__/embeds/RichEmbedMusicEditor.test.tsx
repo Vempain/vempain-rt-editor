@@ -2,7 +2,6 @@
  * Tests for RichEmbedMusicEditor – covers identifier validation,
  * initial value pre-population, confirmation and cancellation.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
@@ -129,4 +128,3 @@ describe('RichEmbedMusicEditor', () => {
         expect(onCancel).toHaveBeenCalledTimes(1);
     });
 });
-

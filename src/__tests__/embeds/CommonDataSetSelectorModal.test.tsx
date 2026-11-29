@@ -2,7 +2,6 @@
  * Tests for CommonDataSetSelectorModal – covers data loading, client-side
  * filtering, selection, and error handling.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
@@ -237,5 +236,3 @@ describe('RichEmbedGpsTimeSeriesEditor', () => {
         expect(onCancel).toHaveBeenCalledTimes(1);
     });
 });
-
-
