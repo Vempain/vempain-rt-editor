@@ -1,7 +1,7 @@
 /**
  * Tests of the page style editor: the CSS text mode and the visual mode edit the same string and the author switches between them.
  */
-import React, {useState} from 'react';
+import {useState} from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {fireEvent, render, screen, within} from '@testing-library/react';
 import {PageStyleEditor, type PageStyleEditorProps} from '../PageStyleEditor';

@@ -2,7 +2,6 @@
  * Tests for RichEmbedCarouselEditor – covers item management, autoplay/dotDuration/speed
  * settings, initial value pre-population, confirmation and cancellation.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

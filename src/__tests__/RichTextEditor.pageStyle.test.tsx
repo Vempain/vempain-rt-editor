@@ -1,7 +1,6 @@
 /**
  * Tests for the page style preview: the CSS of the page being edited is applied to the editing canvas only.
  */
-import React from 'react';
 import {describe, expect, it} from '@jest/globals';
 import {RichTextEditor} from '../RichTextEditor';
 import {renderWithProviders} from '../test-utils/renderWithProviders';

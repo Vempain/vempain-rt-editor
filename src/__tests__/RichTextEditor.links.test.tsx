@@ -2,7 +2,6 @@
  * Tests for the internal link suggestions of the link dialog: with a `findInternalLinks` provider the URL field suggests the
  * published pages and files of the host, without one it stays a plain URL field.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {fireEvent, screen, waitFor} from '@testing-library/react';
 import {RichTextEditor} from '../RichTextEditor';

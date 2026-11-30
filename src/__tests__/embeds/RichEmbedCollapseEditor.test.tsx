@@ -2,7 +2,6 @@
  * Tests for RichEmbedCollapseEditor – covers item management (add/remove),
  * initial item pre-population, validation, confirmation and cancellation.
  */
-import React from 'react';
 import {describe, expect, it, jest} from '@jest/globals';
 import {screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
@@ -117,4 +116,3 @@ describe('RichEmbedCollapseEditor', () => {
         expect(onCancel).toHaveBeenCalledTimes(1);
     });
 });
-
